@@ -5,34 +5,99 @@
             .white-box {
             background-color: white; /* Nền trắng */
             width: 90%;             /* Chiều rộng chiếm 90% màn hình thiết bị (cho linh hoạt) */
-            max-width: 450px;       /* Chiều rộng tối đa (để không bị quá to trên máy tính) */
-            padding: 30px;          /* Khoảng cách từ nội dung đến viền */
+            max-width: 400px;       /* Chiều rộng tối đa (để không bị quá to trên máy tính) */
+            padding: 40px;          /* Khoảng cách từ nội dung đến viền */
             box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Hiệu ứng đổ bóng nhẹ  */
-            margin: 20px auto;
+            margin:  auto;
+           
+
         }
             
             
         </style>
     </head>
     <body style="background-color: rgb(105, 216, 140);">
-        <h2 style="text-align: center;">BIỂU MẪU KHẢO SÁT ITviec</h2>
+        <h2 style="text-align: center;"><b>BIỂU MẪU KHẢO SÁT ITviec</b></h2>
         <div class="white-box">
           <form>
-           <label for="name">Họ tên</label><br>
-            <input type="text" id="name" placeholder="Nhập tên của bạn"><br>
-            
-            <label for="email">Email</label><br>
-            <input type="email" id="email" placeholder="Nhập email của bạn"><br>
-            
-            <label for="tuoi">Tuổi</label><br>
-            <input type="text" id="tuoi" placeholder="Nhập tuổi"><br>
-
-            <label for="sv">Hiện tại bạn đang là?</label><br>
-            <select id="sv" name="Học sinh/ sinh viên">
-                <option value="sinh vien">Sinh viên</option>
-                <option value="hoc sinh">Học sinh </option>
-            </select>
-
+           <table style="width: 100%;">
+            <tr>
+                <td>Họ Tên</td>
+            </tr>
+            <tr>
+                <td>
+                <input type="text" style="width: 100%;" placeholder="Nhập tên của bạn">
+                </td>
+            </tr>
+            <tr>
+                <td>Email</td>
+            </tr>
+            <tr>
+                <td>
+                <input type="text" style="width: 100%;" placeholder="Nhập email của bạn">
+                </td>
+            </tr>
+            <tr>
+                <td>Tuổi</td>
+            </tr>
+            <tr>
+                <td>
+                <input type="text" style="width: 100%;" placeholder="Nhập tuổi">
+                </td>
+            </tr>
+            <tr>
+                <td>Hiện tại bạn đang là?</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="sv" name="sv" style="width: 80%;">
+                    <option value="Sinh viên/Học sinh">Sinh viên/Học sinh</option>
+                    <option value="Sinh viên">Sinh viên</option>
+                    <option value="Học sinh">Học sinh</option>
+                </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Bạn sẽ giới thiệu ITviec với bạn bè chứ?</td>
+            </tr>
+            <tr>
+                
+                <td style ="width: 80%">
+                    <input type ="radio" id="có" name="co">
+                    <label for="html">Có</label><br>
+                     <input type ="radio" id="no" name="no">
+                    <label for="html">Không</label><br>
+                    <input type ="radio" id="no" name="no">
+                    <label for="html">Có thể</label><br>
+                </td>
+            </tr>
+            <tr>
+                <td>Ngôn ngữ lập trình và Framework bạn đã biết? <small>(có thể chọn nhiều đáp án)</small></td>
+            </tr>
+            <tr>
+                <td style ="width: 80%">
+                    <input type ="checkbox" id="có" name="co">
+                    <label for="html">C</label><br>
+                     <input type ="checkbox" id="no" name="no">
+                    <label for="html">C++</label><br>
+                    <input type ="checkbox" id="no" name="no">
+                    <label for="html">C#</label><br>
+                </td>
+            </tr>
+            <tr>
+                <td>Bạn có câu hỏi gì cho ITviec không?</td>
+            </tr>
+            <tr>
+                <td>
+                    <textarea name="message" rows="3" placeholder="Enter your comment here" style="width: 100%; box-sizing: border-box;"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <TD>
+                    <button type="submit" style="width: 100%; height: 40px; background: #28a745; color: white; border: none;">Submit</button>
+                </TD>
+            </tr>
+            </table>
           </form>
         </div>
     </body>
